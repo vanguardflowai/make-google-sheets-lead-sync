@@ -18,9 +18,9 @@ Automatically sync inbound leads from webhooks, forms, or ad platforms into your
 ---
 
 ### 🛒 Download Blueprint & Documentation
-Get the full blueprint, setup guide, and JSON file directly on Gumroad:
+Get the full blueprint, setup guide, and JSON file directly on Gumroad with an exclusive discount:
 
-👉 **[Click Here to Download on Gumroad](https://vanguardflow.gumroad.com/l/lead-sync-pipeline)**
+👉 **[Click Here to Claim Discount & Download on Gumroad](https://vanguardflow.gumroad.com/l/lead-sync-pipeline/LAUNCH12)**
 
 ---
 Developed with ❤️ by **Vanguard Flow AI**
